@@ -1,0 +1,23 @@
+{
+  "name": "playwright-multi-site-automation",
+  "version": "1.0.0",
+  "description": "Production-grade Playwright test framework for multi-site dealer web apps — Page Object Model, custom fixtures, tag-based prod/dev separation.",
+  "private": true,
+  "scripts": {
+    "test":          "npx playwright test --project=dev",
+    "test:prod":     "npx playwright test --project=prod",
+    "test:smoke":    "npx playwright test --project=dev --grep '@smoke'",
+    "test:func":     "npx playwright test --project=dev --grep '@functional'",
+    "test:ui":       "npx playwright test --project=dev --ui",
+    "report":        "npx playwright show-report",
+    "report:allure": "allure serve allure-results"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "allure-playwright": "^3.0.0",
+    "allure-js-commons": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

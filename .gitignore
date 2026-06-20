@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+allure-results/
+playwright/.cache/
+blob-report/
+.pw-browsers/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
